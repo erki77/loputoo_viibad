@@ -1,5 +1,8 @@
 # Muutuste logi
 
+## 26.11.2026
+* Kataloogi `03\Tegevusplaani_koostamine` lisandus viip, millega küsida protokolli, mille alusel TI vahend saaks testida tarkvara kasutatavust ning juhiseid testitulemuste esitamiseks.
+
 ## 18.11.2026
 * Kataloogi `03` lühikokkuvõtete loomise viibas täpsustati, et eesti keelne pealkiri on Lühikokkuvõte, mitte Annotatsioon.
 
