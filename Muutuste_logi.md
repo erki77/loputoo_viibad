@@ -1,5 +1,9 @@
 # Muutuste logi
 
+## 27.11.2026
+* Kataloogis `03\Tegevusplaani_koostamine` nimetati senine eksperimendi plaani koostamise viip ümber töö tegemise plaani küsimise viibaks.
+* Kataloogi `03\Tegevusplaani_koostamine` lisandus viip, millega küsida eksperimendi plaani ja eksperimendi tulemuste esitamise plaani.
+
 ## 26.11.2026
 * Kataloogi `03\Tegevusplaani_koostamine` lisandus viip, millega küsida protokolli, mille alusel TI vahend saaks testida tarkvara kasutatavust ning juhiseid testitulemuste esitamiseks.
 
