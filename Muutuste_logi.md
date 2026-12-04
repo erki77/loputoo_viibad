@@ -1,5 +1,8 @@
 # Muutuste logi
 
+## 04.12.2026
+* Kataloogis `03` lisati viip mustrite komplekti loomiseks, mis kirjeldavad valdkonnas levinud praktikaid.
+
 ## 27.11.2026
 * Kataloogis `03\Tegevusplaani_koostamine` nimetati senine eksperimendi plaani koostamise viip ümber töö tegemise plaani küsimise viibaks.
 * Kataloogi `03\Tegevusplaani_koostamine` lisandus viip, millega küsida eksperimendi plaani ja eksperimendi tulemuste esitamise plaani.
